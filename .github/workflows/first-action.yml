@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print Greeting
-        run: echo "Hello Sexy"
+        run: echo "Hello Sexy!"
       - name: Print Goodbye  
         run: echo "See Ya Later!"
       
